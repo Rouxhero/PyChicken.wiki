@@ -29,7 +29,7 @@ Do not care about Path parameter or Post parameter. It's managed in Controller d
 
 ### Add in an other file
 
-If you had to much url, you can split the data in other file, instead you put it in `app/route` and you add it to ``__init__.py` : 
+If you had to much url, you can split the data in other file, instead you put it in `app/route` and you add it to `__init__.py` : 
 ```py
 # File app/route/__init__.py
 # from ..
