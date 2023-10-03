@@ -6,6 +6,7 @@
   * [Run](https://github.com/Rouxhero/PyChicken/wiki/Run)
 * Use
   * [Add routes](https://github.com/Rouxhero/PyChicken/wiki/Add-Content)
+  * [Add Controller](https://github.com/Rouxhero/PyChicken/wiki/Add-Controller)
 
 
 
