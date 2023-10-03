@@ -1,7 +1,7 @@
 # Wiki
 
 * [Home](https://github.com/Rouxhero/PyChicken/wiki)
-* setup
+* Setup
   * [Installation](https://github.com/Rouxhero/PyChicken/wiki/Installation)
   * [Run](https://github.com/Rouxhero/PyChicken/wiki/Run)
 * Use
